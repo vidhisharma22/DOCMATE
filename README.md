@@ -199,7 +199,7 @@ We welcome contributions to Docmate! Here's how you can help:
 
 ## 📞 Support
 
-- 📧 Email: abhinavgautam092@gmail.com
+- 📧 Email: sharmavidhi507@gmail.com
 
 
 ---
